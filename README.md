@@ -25,6 +25,9 @@ ChatGPT, Claude, Cursor and VS Code sign in with OAuth, so the URL is all you ne
 
 Try: "Use Shotlane to check whether example.com looks right on phone, tablet and desktop."
 
+Gemini CLI: `gemini extensions install https://github.com/shotlane/shotlane`. Kiro: Powers → Add Custom Power → Import power
+from GitHub, with this repo's URL. Both sign in with OAuth.
+
 ## Agent Skill
 
 ```bash

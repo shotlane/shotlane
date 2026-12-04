@@ -1,0 +1,8 @@
+{
+  "name": "shotlane",
+  "version": "1.0.0",
+  "description": "A real browser for your agent: screenshots, phone, tablet and desktop checks, pages as Markdown and HTML to PDF.",
+  "mcpServers": {
+    "shotlane": { "httpUrl": "https://shotlane.dev/mcp" }
+  }
+}
