@@ -1,5 +1,7 @@
 # Shotlane
 
+[![Shotlane MCP connector](https://glama.ai/mcp/connectors/dev.shotlane/shotlane/badges/score.svg)](https://glama.ai/mcp/connectors/dev.shotlane/shotlane)
+
 [Shotlane](https://shotlane.dev) gives agents a real browser. Screenshots, phone, tablet and desktop checks, pages as
 Markdown and HTML to PDF, as an MCP server and an Agent Skill.
 
